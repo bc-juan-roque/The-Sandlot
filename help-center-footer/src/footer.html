@@ -180,11 +180,6 @@
 
   @media (prefers-reduced-motion: reduce) { .col__chev, .col__list a, .support, .social a { transition: none; } }
   @media (max-width: 600px) { .wordmark { height: 28px; } }
-
-  /* REVIEW ONLY: flags footer items that still have no link (href="#"). Delete this rule before shipping. */
-  .footer a[href="#"], .footer .col__list a[href="#"]:hover, .footer .legal__left a[href="#"]:hover {
-    color: #ff5a5f; text-decoration: underline dotted; text-underline-offset: 3px;
-  }
 </style>
 </head>
 <body>
@@ -241,10 +236,10 @@
               </button>
             </h3>
             <ul class="col__list">
-              <li><a href="https://support.bigcommerce.com/s/article/Getting-Started-Introduction">Getting Started</a></li>
-              <li><a href="https://support.bigcommerce.com/s/article/Getting-Started-with-the-Knowledge-Base" data-href-new="https://docs.commerce.com/bigcommerce/knowledge" data-switch="2026-12-15">Help Articles</a></li>
-              <li><a href="https://docs.bigcommerce.com/developer/docs/overview/quick-start">Developer Docs</a></li>
-              <li><a href="https://commerce-en-community.insided.com/product-updates">Product Updates</a></li>
+              <li><a href="https://support.bigcommerce.com/s/article/Getting-Started-Introduction" target="_blank" rel="noopener">Getting Started</a></li>
+              <li><a href="https://support.bigcommerce.com/s/article/Getting-Started-with-the-Knowledge-Base" target="_blank" rel="noopener" data-href-new="https://docs.commerce.com/bigcommerce/knowledge" data-switch="2026-12-15">Help Articles</a></li>
+              <li><a href="https://docs.bigcommerce.com/developer/docs/overview/quick-start" target="_blank" rel="noopener">Developer Docs</a></li>
+              <li><a href="https://community.commerce.com/product-updates">Product Updates</a></li>
             </ul>
           </div>
           <div class="col">
@@ -255,10 +250,10 @@
               </button>
             </h3>
             <ul class="col__list">
-              <li><a href="https://docs.feedonomics.com/product/introduction">Getting Started</a></li>
-              <li><a href="https://docs.feedonomics.com/product/introduction">Help Articles</a></li>
+              <li><a href="https://docs.feedonomics.com/product/introduction" target="_blank" rel="noopener">Getting Started</a></li>
+              <li><a href="https://docs.feedonomics.com/product/introduction" target="_blank" rel="noopener">Help Articles</a></li>
               <li><a href="https://docs.feedonomics.com/developer/docs/overview/quick-start" target="_blank" rel="noopener">Developer Docs</a><span class="ext" aria-hidden="true">↗</span></li>
-              <li><a href="#" target="_blank" rel="noopener">Product Updates</a><span class="ext" aria-hidden="true">↗</span></li>
+              <li><a href="https://community.commerce.com/product-updates" target="_blank" rel="noopener">Product Updates</a><span class="ext" aria-hidden="true">↗</span></li>
             </ul>
           </div>
         </div>
@@ -301,10 +296,8 @@
       <div class="legal__left">
         <img class="wordmark" src="assets/logos/commerce.svg" alt="Commerce">
         <span>© <span id="year">2026</span> Commerce</span>
-        <a href="#">Privacy Policy</a>
-        <a href="#">Terms of Service</a>
-        <a href="#">Cookie Settings</a>
-        <a href="#">Accessibility</a>
+        <a href="https://community.commerce.com/community-news-32/community-code-of-conduct-50609">Community Code of Conduct</a>
+        <a href="https://community.commerce.com/community-news-32/commerce-community-guide-50610">Commerce Community Guide</a>
       </div>
       <ul class="social" aria-label="Commerce on social media">
         <li><a href="https://x.com/poweredbycmrc" target="_blank" rel="noopener" aria-label="X (formerly Twitter)"><img src="assets/social/x.svg" alt=""></a></li>
